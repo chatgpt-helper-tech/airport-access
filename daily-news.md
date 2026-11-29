@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年11月29日 04:34:07
+更新时间：2026年11月29日 13:33:06
 
-1. [Israeli leadership rivals to hold critical talks to break election deadlock](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
-2. [Google halts 'illegal construction' of Belgian AI data centre](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss)
-3. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
-4. [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
-5. ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
-6. [Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror](https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html)
-7. [Why Spain's upcoming election matters to the world](https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world)
-8. [Taiwan's local elections could have big impact on geopolitics across the region](https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region)
-9. [Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond](https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html)
-10. [Macy's Thanksgiving Day Parade returns for 100th year after historic postponement](https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss)
+1. [Record Gold Prices Are Fueling Deadly Disease Outbreaks](https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html)
+2. [New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine](https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html)
+3. [Israeli leadership rivals seek to 'bridge substantial differences' in talks](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
+4. [Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis](https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html)
+5. [Israel's Netanyahu and Eisenkot meet to discuss forming unity government](https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government)
+6. [Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks](https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks)
+7. [Spain’s Far Right Could Break Through in Elections on Sunday: What to Know](https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html)
+8. [Spaniards vote in contentious election that could see far-right gains](https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez)
+9. [Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
+10. [Spaniards vote in general election with PM Sanchez in tight race](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
