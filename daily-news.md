@@ -1,11 +1,11 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年11月29日 03:31:37
+更新时间：2026年11月29日 04:34:07
 
-1. [Google halts 'illegal construction' of Belgian AI data centre](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss)
-2. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
-3. [Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+1. [Israeli leadership rivals to hold critical talks to break election deadlock](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+2. [Google halts 'illegal construction' of Belgian AI data centre](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss)
+3. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
 4. [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
 5. ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
 6. [Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror](https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html)
