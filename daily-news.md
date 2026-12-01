@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月1日 06:33:58
+更新时间：2026年12月1日 10:32:21
 
-1. [Canadian government detects suspected AI-assisted cyberattack](https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack)
-2. [The retired Israeli generals protecting Palestinians from West Bank settler attacks](https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss)
-3. [Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief](https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html)
-4. [Los Angeles braces for 'life-threatening' storms and flash floods](https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss)
-5. [North Korea's Kim Jong Un heads to China for first state visit](https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit)
-6. [Why Is Kim Jong-un Going to China, and What’s in It for Xi?](https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html)
-7. [Eight people arrested in Australia for allegedly assisting fugitive who gunned down police](https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss)
-8. [US judge pauses planned firing squad execution of Fort Hood attacker](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)
-9. [Estonia's border shutdown with Russia poses dilemma for families](https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss)
-10. [Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks](https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html)
+1. [Ukraine Tests Limits of Law With Strikes on Distant Russian Ships](https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html)
+2. [A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges](https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html)
+3. [As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It](https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html)
+4. [U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?](https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html)
+5. [US judge pauses planned firing squad execution of Fort Hood attacker](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)
+6. [Ukrainians adapt to Russian attacks on railway system](https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system)
+7. [Anthropic says it has found theoretical weaknesses in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)
+8. [The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?](https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html)
+9. [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss)
+10. [Pakistan asks Netflix to block Indian content in tit-for-tat move](https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
