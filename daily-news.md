@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月2日 12:35:17
+更新时间：2026年12月3日 02:37:36
 
-1. [Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett](https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader)
-2. [How Iceland Raced to Save Sailors From a Disaster in Icy Waters](https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html)
-3. [Several injured in fire at Central African Republic facility housing US-deported migrants](https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss)
-4. [UK to sanction 'Russia's answer' to Starlink satellite system](https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss)
-5. [China tested a new space-based weapon, Pentagon says](https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss)
-6. [The Indiana Trucker Documenting Life as a Wife Under the Taliban](https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html)
-7. [China and North Korea draw closer as Xi and Kim agree to deepen cooperation](https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea)
-8. [US considering new Arctic strategy that would push allies to ramp up security spending](https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss)
-9. [A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial](https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html)
-10. [Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift](https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html)
+1. [German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)
+2. [Rubio warns Ukraine war risks spreading into other countries](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)
+3. [Russian Strikes, Including on Opera House, Kill Civilians in Kyiv](https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html)
+4. [Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis](https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html)
+5. [Confusion as hundreds feared dead in boat incident off Mauritania](https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss)
+6. [Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee](https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html)
+7. [Spanish Police Ask to Investigate Pedro Sánchez](https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html)
+8. [As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets](https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html)
+9. [Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets](https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html)
+10. [Trump condemns decision to strip John Wayne's name from California airport](https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
