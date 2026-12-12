@@ -1,12 +1,12 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月12日 05:38:32
+更新时间：2026年12月12日 06:32:40
 
-1. [Senate passes funding bill to avert US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)
-2. [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
-3. [Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
-4. [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+1. [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+2. [Senate passes funding bill to avert US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)
+3. [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
+4. [Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
 5. [U.S. draw sets up Sweden showdown at 2027 Women's World Cup](https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027)
 6. [Trump and Putin Announce Holiday Cease-Fire in Ukraine War](https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html)
 7. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
