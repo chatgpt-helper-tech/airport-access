@@ -1,6 +1,6 @@
 # 机场推荐 2026：稳定科学上网Clash机场，适合 ChatGPT、流媒体
 
-**内容最后更新：2026年12月03日**
+**内容最后更新：2026年12月13日**
 
 > **快速结论：**
 >
@@ -27,7 +27,7 @@
 | 综合主力、最少折腾 | **BoostNet：¥49/月，200GB/月** | 三网直连 IEPL + 自研客户端，AI、流媒体和办公综合均衡 | 官方客户端优先 | [立即注册](https://tw.boostqz.com/?path=register&code=kKMFirlm) |
 | IEPL 线路和晚高峰视频 | **悠兔：¥39/月，150GB/月** | 高端 IEPL，晚高峰视频样本更突出 | 适合长期主力 | [立即注册](https://tw.youtu1.com/?path=register&code=erkQTmbM) |
 | 预算敏感、设备多、看剧和日常 AI | **小蜜蜂：¥20/月，120GB/月** | 深港 IEPL，不限设备，更偏流媒体性价比 | 直接使用官方客户端 | [立即注册](https://tangwu095.xmfvipaff01.cc/register?aff=oClLBb5A) |
-| 月付试用或轻量备用 | **u1s1：¥20/月，120GB/月** | 月付门槛低，适合先试水 | 注意订阅重置规则 | [立即注册](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) |
+| 月付试用或轻量备用 | **u1s1：¥24.50/月，150GB/月** | 月付门槛低，适合先试水 | 注意订阅重置规则 | [立即注册](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) |
 | 团队办公、多人协作、稳定第一 | **WgetCloud：¥297 起 / 90 天（月均 ¥99）** | 自研面板 + IEPL 专线，主打全年在线率和售后响应 | 偏团队 / 企业级稳定，不主打低价 | [立即注册](https://invite.wgetcloud.ltd/auth/register?code=kVJQPh)（需外网环境） |
 | 多国家节点、家宽 IP、Netflix / Spotify 和 AI | **TAG：Special ¥162/年；Bronze ¥185/季** | 330+ 条线路、100+ 国家地区，家宽与原生节点丰富 | 仅限中国大陆；TikTok 不作保证 | [立即注册](https://1028605.l49.net/#/auth/0XHcA2ji) |
 | IPLC 专线、原生 IP、看重性价比 | **灵猫：¥25/月，150GB/月** | 全 IPLC 专线 + VLESS，不限速无倍率，原生 IP 解锁流媒体与 AI | 暂时仅支持官方客户端，不支持 Clash | [立即注册](https://realvpntest.civetaff.com/#/?code=2oZRkmKE) |
@@ -43,7 +43,7 @@
 | **BoostNet** | 三网直连 IEPL / Anytls / 自研客户端 | ChatGPT / Claude / Copilot 日常主力 | Netflix / Disney+ / YouTube | 常规套餐 5 台同时使用 | 仅限中国大陆使用，新疆不可用 | [立即注册](https://tw.boostqz.com/?path=register&code=kKMFirlm) |
 | **悠兔** | 广东入口 / 高端 IEPL / Shadowsocks | ChatGPT 基本全解锁，日美节点优先 | YouTube / Netflix / Disney+ / TikTok | 默认 5 个设备 / IP | 禁 BT / P2P / PT；小白用户优先官方客户端 | [立即注册](https://tw.youtu1.com/?path=register&code=erkQTmbM) |
 | **小蜜蜂** | 深圳入口 / 深港 IEPL / Trojan | ChatGPT / Copilot / Gemini 等常见 AI 场景 | Netflix / Disney+ / HBO / TikTok | 不限设备数 | 当前直接使用官方客户端；套餐和解锁以官网为准 | [立即注册](https://tangwu095.xmfvipaff01.cc/register?aff=oClLBb5A) |
-| **u1s1** | IPLC / IEPL / BGP 三网优化 / SS | ChatGPT / Claude / Midjourney / Cursor | Netflix / Disney+ / HBO / DAZN / TikTok | 套餐不限设备，以官网风控规则为准 | 订阅重置规则需要注意 | [立即注册](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) |
+| **u1s1** | IPLC / IEPL / BGP 三网优化 / SS 或 VLESS（按套餐） | ChatGPT / Claude / Midjourney / Cursor | Netflix / Disney+ / HBO / DAZN / TikTok | 套餐不限设备，以官网风控规则为准 | 订阅重置规则需要注意 | [立即注册](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) |
 | **WgetCloud** | 广州 BGP / IEPL / Trojan + Shadowsocks | 优质 / 精品档更适合 ChatGPT、Claude、Copilot、Cursor | 全球流媒体，优质 / 精品档更合适 | 基础 / 优质 / 精品档分别 3 / 4 / 5 个在线 IP | 企业级稳定与售后是强项；普通个人按需选择 | [立即注册](https://invite.wgetcloud.ltd/auth/register?code=kVJQPh)（需外网环境） |
 | **TAG机场** | 深港 IEPL + 海外入口 / Shadowsocks | ChatGPT / Claude / Gemini / Cursor 等主流 AI，具体以节点为准 | Netflix / Hulu / HBO / Disney+ / Dazn 等；TikTok 不作保证 | Bronze / Silver / Gold 最多 10 台；Special 最多 5 台；Team 最多 30 台 | 仅限中国大陆；海外、新疆及港澳台不可用；禁止共享订阅 | [立即注册](https://1028605.l49.net/#/auth/0XHcA2ji) |
 | **灵猫** | 全 IPLC 专线 / VLESS / 官方客户端 | ChatGPT / Gemini 等 AI 工具，原生 IP 落地 | Netflix / Hulu / HBO / Disney+ / TikTok | 不限速、无倍率；不限制客户端数量，可多设备同时使用 | 暂不支持 Clash 等通用客户端；iOS 用 Nextin | [立即注册](https://realvpntest.civetaff.com/#/?code=2oZRkmKE) |
@@ -78,6 +78,7 @@
 
 **近期跟踪记录：**
 
+- **2026-12-13：** 更新 u1s1 月付套餐价格、入门档流量和协议说明，补充 288GB 不限时包。
 - **2026-10-15：** 更新 WgetCloud 三档 90 天套餐价格与配置，补充流量配额及每 30 天重置规则，同步调整起售价说明。
 - **2026-10-12：** 新增灵猫机场（全 IPLC 专线 / VLESS），补充套餐、节点解锁、测速与晚高峰 YouTube 4K 实测；当前共七家推荐。
 - **2026-09-25：** 恢复小蜜蜂推荐及原有内容，同时保留 WgetCloud，当前共六家推荐；同步调整导航、对比表和选购建议。
@@ -376,19 +377,19 @@ BoostNet 的优势不是单项参数最夸张，而是整体体验更均衡：�
 
 - **推荐定位：** 预算敏感用户的月付试用 / 轻量备用
 - **推荐标签：** 月付试用
-- **关键词：** IPLC 专线 / BGP 三网智能优化 / IEPL 专线出口 / 月付低门槛 / 套餐不限设备 / SS 协议
+- **关键词：** IPLC 专线 / BGP 三网智能优化 / IEPL 专线出口 / 月付低门槛 / 套餐不限设备 / SS / VLESS
 
 > **购买建议**
 >
 > - **一句话：** 预算紧、想先用月付低门槛试试水，可以再看它。
 > - **适合：** 学生党、轻量远程办公、资料检索和日常备用，覆盖 ChatGPT、Claude、Midjourney、Cursor、YouTube、Netflix、Disney+、TikTok 等常见场景。
 > - **不适合：** 完全不想关注订阅重置规则，或需要明确企业 SLA、专属客服和长期合同保障的人。
-> - **默认套餐：** **¥20/月 120GB**，轻度备用看 ¥96/年 60GB/月，追剧 / 会议 / 多设备优先 ¥40/月 300GB。
-> - **放心点：** 月付仅 ¥20 门槛低，适合先验证本地节点、晚高峰和常用平台。
+> - **默认套餐：** **¥24.50/月 150GB**，轻度备用看 ¥96/年 60GB/月，追剧 / 会议 / 多设备优先 ¥36.50/月 300GB。价格以结算页为准。
+> - **放心点：** 可以先按月付费，验证本地节点、晚高峰和常用平台。
 > - **先确认：** 订阅重置有阶段性次数规则，别频繁重置。
 > - **注册入口：** [立即注册 u1s1](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c)
 
-如果你当前最在意的是 **月付门槛、轻量试用和 AI / 流媒体基本可用性**，u1s1 仍然是可以补看的选择。它的 ¥96 年包适合学生党查资料、日常网页、社交聊天和轻量 AI；如果只是想先月付试水，¥20/月的 120GB 套餐门槛也比较低。
+如果你当前最在意的是 **月付门槛、轻量试用和 AI / 流媒体基本可用性**，可以先用 150GB 月付档。每月都有轻量需求，可以看 60GB/月的年付档；偶尔使用，可以看 288GB 不限时包。
 
 u1s1 的核心优势是性价比和月付门槛：采用 BGP 三网智能优化 + IEPL 专线出口，套餐侧支持不限速和不限设备数量，并覆盖 ChatGPT、Claude、Midjourney、Netflix、Disney+、HBO、DAZN、TikTok 等主流 AI 工具和流媒体场景。实际速度、设备风控和解锁表现仍建议以官网规则、所选节点和晚高峰实测为准。
 
@@ -399,7 +400,7 @@ u1s1 的核心优势是性价比和月付门槛：采用 BGP 三网智能优化 
 | 评测维度 | 详情说明 |
 | --- | --- |
 | 线路类型 | IPLC 专线、BGP 三网智能优化 + IEPL 专线出口 |
-| 协议支持 | 全平台 SS 协议支持，覆盖 iOS / Android / Windows / macOS |
+| 协议支持 | 就是好用包（60GB/月年付档）标注 SS，不限时包和四档常规月付标注 VLESS，覆盖 iOS / Android / Windows / macOS |
 | 峰值带宽 | 最高 2000Mbps，以实际节点、运营商和使用时段为准 |
 | 设备限制 | 套餐不限制 IP 地址与连接设备数量，实际以官网风控规则为准 |
 | 流媒体解锁 | Netflix / Disney+ / HBO / DAZN / TikTok 等主流平台，以实际节点为准 |
@@ -411,16 +412,17 @@ u1s1 的核心优势是性价比和月付门槛：采用 BGP 三网智能优化 
 
 > **订阅使用提醒：** 近期为应对行业波动，u1s1 启动阶段性订阅策略。非特殊情况不要频繁重置订阅；如导入订阅出现 404 等报错，建议回到官网主页重新复制订阅后再导入。具体规则以官网公告为准。
 
-### 套餐价格（按 2026-05-02 整理，以结算页为准）
+### 套餐价格（按 2026-12-13 整理，以结算页为准）
 
-| 套餐 | 价格 | 每月流量 | 核心配置 | 适合谁 |
+| 套餐 | 价格 | 流量 | 核心配置 | 适合谁 |
 | --- | ---: | ---: | --- | --- |
-| u1s1 · 就是好用包 | ¥96 / 年 | 60GB | BGP 三网智能优化 + IEPL 专线出口、套餐不限设备、全平台 SS、AI / 流媒体解锁 | 学生党、资料检索、轻量 AI、日常网页和轻量视频 |
-| u1s1 · 普通人真够了包 | ¥20 / 月 | 120GB | 套餐不限设备，Netflix / Disney+ / HBO / DAZN 解锁、支持 ChatGPT / Claude / Midjourney | 月付试水、刷视频、看剧、远程办公和日常主力 |
-| u1s1 · 你以为用不到包 | ¥40 / 月 | 300GB | 同线路能力，流量更宽裕 | 追剧党、会议较多、多设备同时在线 |
-| u1s1 · 瘾大就拉满包 | ¥100 / 月 | 700GB | 大流量专线方案 | 多终端家庭、远程办公团队、重度媒体用户 |
-| u1s1 · 我全都要包 | ¥180 / 月 | 1500GB | 大流量多人共享场景 | 小团队运营、跨国协作、AI 效率工作 |
-| u1s1 · 定制包 | ¥600 / 月起 | 定制 | 个人 / 企业定制化网络方案 | 跨境电商、TikTok 运营、海外直播、业务专线需求 |
+| u1s1 · 就是好用包 | ¥96 / 年 | 60GB / 月 | BGP 三网智能优化 + IEPL 专线出口、套餐不限设备、全平台 SS、AI / 流媒体解锁 | 学生党、资料检索、轻量 AI、日常网页和轻量视频 |
+| u1s1 · 不限时包 | ¥168 / 一次性 | 288GB 总量 | VLESS，流量不限时 | 低频使用、备用 |
+| u1s1 · 普通人真够了包 | ¥24.50 / 月 | 150GB / 月 | VLESS、套餐不限设备，支持常见 AI 工具和流媒体 | 月付试水、刷视频、看剧、远程办公和日常主力 |
+| u1s1 · 你以为用不到包 | ¥36.50 / 月 | 300GB / 月 | 同线路，流量更宽裕 | 追剧党、会议较多、多设备同时在线 |
+| u1s1 · 瘾大就拉满包 | ¥73.50 / 月 | 700GB / 月 | 大流量专线方案 | 多终端家庭、远程办公团队、重度媒体用户 |
+| u1s1 · 我全都要包 | ¥148.50 / 月 | 1500GB / 月 | 大流量多人共享场景 | 小团队运营、跨国协作、AI 效率工作 |
+| u1s1 · 定制包 | ¥600 / 月 | 咨询客服 | 个人 / 企业定制化网络方案 | 跨境电商、TikTok 运营、海外直播、业务专线需求 |
 
 > **套餐补充说明：** 官方说明每两个月额外增加 200M 带宽冗余，用于缓解晚高峰压力；具体生效方式、节点分配和套餐权益以官网公告与结算页为准。
 
@@ -709,7 +711,7 @@ TAG 是一家运营多年的 IEPL 专线机场，公开信息显示由香港运�
 | 使用强度 | 建议流量 | 适合套餐 |
 | --- | ---: | --- |
 | 轻度查资料、偶尔使用 ChatGPT | 50-100GB/月 | 小蜜蜂大黄蜂年付 / u1s1 年包 / 灵猫年付小包 |
-| 日常 AI、网页、资料检索和少量视频 | 120-200GB/月 | 小蜜蜂畅游版，u1s1 120GB/月，BoostNet 200G/月，灵猫 Small 150GB/月 |
+| 日常 AI、网页、资料检索和少量视频 | 120-200GB/月 | 小蜜蜂畅游版，u1s1 150GB/月，BoostNet 200G/月，灵猫 Small 150GB/月 |
 | 高频 AI、YouTube、Netflix、Disney+ | 300-500GB/月 | 悠兔 300G / 500G，BoostNet 400G，小蜜蜂工蜂 / 蜂王，u1s1 300GB/月，灵猫 Big 300GB/月 |
 | 多设备家庭、重度流媒体和远程会议 | 500GB+/月 | BoostNet 1000G，小蜜蜂蜂王 / 蜂群，u1s1 700G |
 | 团队办公、跨境业务和专业协作 | 重点看在线 IP 和线路质量，而非单纯流量 | WgetCloud 优质 / 精品档 |
@@ -859,7 +861,7 @@ IEPL 和 IPLC 通常属于成本更高的专线或类专线方案，更看重跨
 | 只想选一家长期主力，不想反复比较 | [BoostNet](https://tw.boostqz.com/?path=register&code=kKMFirlm) | 先看 200G/月主力档 |
 | 更看重 IEPL 线路质量和晚高峰视频体验 | [悠兔](https://tw.youtu1.com/?path=register&code=erkQTmbM) | 先看 300G/月主力档 |
 | 预算敏感、设备多、想要低价 IEPL | [小蜜蜂](https://tangwu095.xmfvipaff01.cc/register?aff=oClLBb5A) | 轻度看年付小包，日常主力看 120GB/月或 240GB/月 |
-| 想先月付试用或轻量备用 | [u1s1](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) | 先看 120GB/月，确认可用后再续 |
+| 想先月付试用或轻量备用 | [u1s1](https://realvpntest.vipaff.cc/#/?code=N8zXLB0c) | 月付试用看 150GB/月，低频备用看 288GB 不限时包 |
 | 团队办公、多人协作、稳定第一 | [WgetCloud](https://invite.wgetcloud.ltd/auth/register?code=kVJQPh)（需外网环境） | 优先看优质专线服务 |
 | 多国家节点、家宽 IP、AI 和流媒体 | [TAG机场](https://1028605.l49.net/#/auth/0XHcA2ji) | 轻量先看 Special 年包，日常主力看 Bronze |
 | 全 IPLC 专线、原生 IP、看重性价比 | [灵猫](https://realvpntest.civetaff.com/#/?code=2oZRkmKE) | 先月付 Small（150GB/月）验证，再考虑年付 Small |
