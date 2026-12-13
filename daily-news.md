@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月13日 02:39:29
+更新时间：2026年12月13日 10:35:07
 
-1. [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
-2. [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
-3. [Canada and India Reach Sweeping Trade Deal](https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html)
-4. [Massive explosion rips through Serbian sky early Saturday morning](https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning)
-5. [500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)
-6. [He Helped Topple Maduro. A Giant Oil Deal Was His Reward.](https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html)
-7. [As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril](https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril)
-8. [Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds](https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html)
-9. [Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
-10. [Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
+1. [Thousands Heed Netanyahu’s Call to Protest Israel’s New Government](https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html)
+2. [How Ukrainians Seized Professor Molchanov, a Russian Research Vessel](https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html)
+3. [A nun accused a bishop of rape, questioned her faith -- and then found it anew](https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing)
+4. [New law bans Japanese princess from becoming empress, prompting protests](https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress)
+5. [For Teenage Hero of Bondi, a Year of Recovery and Rediscovery](https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html)
+6. [A Year After Bondi Massacre, Australia Struggles for Unity](https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html)
+7. ['My world fell apart' - Cuban migrant deported by US to Central African Republic](https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss)
+8. [Escaped tiger recaptured alive in India after a week on loose](https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss)
+9. [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
+10. [Volunteers give mattresses and food to those displaced by Serbian blast](https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
