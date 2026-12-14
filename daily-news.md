@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月13日 15:36:10
+更新时间：2026年12月14日 01:31:35
 
-1. [Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal](https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html)
-2. [Eisenkot Gets to Work in Israel Even as Protests Erupt](https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html)
-3. [A 116-year-old Pennsylvania woman has been named the world's oldest person](https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116)
-4. [How Ukrainians Seized Professor Molchanov, a Russian Research Vessel](https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html)
-5. [UNRWA's interim chief fights to keep the agency alive](https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive)
-6. [Protest against Israel's new government leads to arrests](https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government)
-7. [Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
-8. [Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
-9. [Thousands Heed Netanyahu’s Call to Protest Israel’s New Government](https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html)
-10. [A nun accused a bishop of rape, questioned her faith -- and then found it anew](https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing)
+1. [Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html)
+2. [After 8 days on the lam in an Indian forest, an escaped tiger has been captured](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)
+3. [A return to Haiti's Hotel Oloffson](https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson)
+4. [The era of globalism is over, says the Trump administration ahead of G20 summit](https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit)
+5. [Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital](https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital)
+6. [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
+7. [Serbian Factory Blasts Fit a Pattern of Mayhem](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html)
+8. [Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal](https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html)
+9. [Journey drummer Deen Castronovo dies aged 62](https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss)
+10. [Eisenkot Gets to Work in Israel Even as Protests Erupt](https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html)
 <!-- daily-check end -->
