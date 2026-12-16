@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月16日 03:36:15
+更新时间：2026年12月16日 13:34:00
 
-1. [G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi](https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit)
-2. [Trump closes G20 summit by defending relationship with Putin](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
-3. [G20 exposes rifts between Trump and allies on Russia](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss)
-4. [Russia and Ukraine Swap Record Number of POWs](https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html)
-5. [Russia and Ukraine begin largest prisoner exchange of the war](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)
-6. [With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates](https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html)
-7. [Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive](https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss)
-8. [Saddam Hussein's interrogator reveals intimate details about the fallen dictator](https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro)
-9. [U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo](https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html)
-10. [Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea](https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html)
+1. [US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)
+2. [The U.S. Takeover of Cuba’s Economy Has Already Begun](https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html)
+3. [Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists](https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html)
+4. [Officer charged with murder in death of Alex Pretti. And, takeaways from G20](https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick)
+5. [Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’](https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html)
+6. [Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap](https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html)
+7. [Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis](https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html)
+8. [Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel](https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html)
+9. [On Trump’s G20 Stage, Europe Remained in the Wings](https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html)
+10. [Trump closes G20 summit saying Putin wants a deal, but Zelensky does not](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
