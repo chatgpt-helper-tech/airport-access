@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月16日 14:36:36
+更新时间：2026年12月17日 05:38:36
 
-1. [US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)
-2. [The U.S. Takeover of Cuba’s Economy Has Already Begun](https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html)
+1. [Trump vetoes Epstein files bill minutes before deadline](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+2. [Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
 3. [Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel](https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html)
-4. [Greetings from India's Himalayan village dotted with 'ghost houses'](https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses)
-5. [Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap](https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html)
-6. [Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists](https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html)
-7. [Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti](https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss)
-8. [Officer charged with murder in death of Alex Pretti. And, takeaways from G20](https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick)
-9. [Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’](https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html)
-10. [Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis](https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html)
+4. [Former Bachelor Australia star pleads guilty to strangling wife](https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss)
+5. [Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal](https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss)
+6. [Cuba frees 700 prisoners as Trump turns up pressure](https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure)
+7. [Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap](https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html)
+8. [US Supreme Court to review E Jean Carroll judgement against Trump](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)
+9. [Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says](https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html)
+10. ['Morning Edition' hosts revisit their favorite interviews of 2026](https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026)
 <!-- daily-check end -->
