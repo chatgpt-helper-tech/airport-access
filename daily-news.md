@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月17日 08:35:19
+更新时间：2026年12月17日 12:30:28
 
-1. [Nigeria hit by nationwide blackout after power grid collapse](https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss)
-2. [Trump vetoes Epstein files bill minutes before deadline](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
-3. [Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss)
-4. [Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
-5. [Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel](https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html)
-6. [Former Bachelor Australia star pleads guilty to strangling wife](https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss)
-7. [Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal](https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss)
-8. [Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)
-9. [Cuba frees 700 prisoners as Trump turns up pressure](https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure)
-10. [Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap](https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html)
+1. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+2. [Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html)
+3. [Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick)
+4. [Congress to vote on overriding Trump after he vetoes new Epstein bill](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+5. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
+6. [How Iran Uses Billions in Gold to Evade U.S. Sanctions](https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html)
+7. [Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force](https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html)
+8. [France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor](https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html)
+9. [Seven missing after fire breaks out on tanker off Djibouti's coast](https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss)
+10. [Sara Duterte ousted as Philippines vice-president and banned from politics](https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
