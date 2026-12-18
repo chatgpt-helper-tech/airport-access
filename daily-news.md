@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月18日 02:31:15
+更新时间：2026年12月18日 11:34:22
 
-1. [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
-2. ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-3. [New Epstein files bill becomes law after US Congress overrides Trump veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-4. [US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
-5. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
-6. [Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry](https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss)
-7. [The EU fines TikTok $2 billion over its 'addictive' design](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok)
-8. [Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html)
-9. [Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage](https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html)
-10. [At least 13 killed by mudslide in Peruvian Andes](https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss)
+1. [Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'](https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres)
+2. [With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion](https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html)
+3. [Ukraine strikes Russian bridge to Crimea, Moscow-installed official says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+4. [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+5. [Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots](https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html)
+6. [Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.](https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html)
+7. [As data centers boom in Brazil, some Brazilians worry about climate impacts](https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas)
+8. [Poland, U.K. Hacks by Secretive Russian Agency Signal Shift](https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html)
+9. [Why Europe Struggles to Stop Russia’s Shadow War](https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html)
+10. [British Prime Minister proposes abolishing the unelected House of Lords](https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords)
 <!-- daily-check end -->
