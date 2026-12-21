@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月20日 15:38:25
+更新时间：2026年12月21日 12:35:13
 
-1. [Vance calls out hecklers as he's booed at conservative conference](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-2. [Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
-3. [Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
-4. [A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers](https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html)
-5. [Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine](https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine)
-6. [Hezbollah supporters stream into Beirut for anti-government protest](https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest)
-7. [Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again](https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html)
-8. [Maldives says it has documents showing historic claim to Chagos Islands](https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss)
-9. [Hezbollah Supporters Protest Lebanese Government in Beirut](https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html)
-10. [Jordan executes three men over deadly church shooting](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)
+1. [European investigators to help Serbia establish cause of deadly explosion](https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)
+2. [Trump calls Taiwan chips 'made in China,' raising U.S. policy questions](https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions)
+3. [China threatens 'measures' against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
+4. [U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks](https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html)
+5. [Twelve killed after lorry hits bus on highway in UAE's Sharjah](https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss)
+6. [OpenAI shuts down AI model after it created virtual world for 'wedding'](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
+7. [Ukraine Launches New Strikes on Key Crimean Bridge](https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html)
+8. [What We Know About Iran’s Military Budget](https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html)
+9. [Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine](https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html)
+10. [The Billionaire at the Center of Russia’s Weapons Deals With Iran](https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html)
 <!-- daily-check end -->
