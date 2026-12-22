@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月22日 10:34:15
+更新时间：2026年12月22日 15:30:41
 
-1. [Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’](https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html)
-2. [In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned](https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html)
-3. [Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns](https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html)
-4. [Latin America’s Oldest Democracy is Facing a Stress Test](https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html)
-5. [Nigeria shuts border crossings after influx of Arabs expelled from Niger](https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss)
-6. [Singapore jails man who punched passenger for reclining seat on flight](https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss)
-7. [Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine](https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html)
-8. [India bans foreigners from joining anti-government protests](https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss)
-9. [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
-10. ['They want to traumatise a generation': Iranians tell of escalating torture and executions](https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss)
+1. [Major Xbox outage stops some gamers from logging in and playing games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
+2. [As famine looms, the people of the world's youngest nation are losing hope](https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan)
+3. [China and EU criticise US move to restrict AI chip exports](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+4. [What to Know About the Mysterious New MERS Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
+5. [New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
+6. [Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion](https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html)
+7. [China warns of countermeasures if U.S. enacts Congress' AI export controls](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls)
+8. [North Korean leader Kim calls for further expansion of nuclear forces in 2027](https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027)
+9. [Australia says criminal groups, not state actors, are behind a wave of cyberattacks](https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks)
+10. [For First Time Since 1940s, Steelworks in Ukrainian City Go Cold](https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html)
 <!-- daily-check end -->
