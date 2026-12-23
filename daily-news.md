@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月22日 15:30:41
+更新时间：2026年12月23日 10:31:50
 
-1. [Major Xbox outage stops some gamers from logging in and playing games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
-2. [As famine looms, the people of the world's youngest nation are losing hope](https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan)
-3. [China and EU criticise US move to restrict AI chip exports](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
-4. [What to Know About the Mysterious New MERS Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
-5. [New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
-6. [Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion](https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html)
-7. [China warns of countermeasures if U.S. enacts Congress' AI export controls](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls)
-8. [North Korean leader Kim calls for further expansion of nuclear forces in 2027](https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027)
-9. [Australia says criminal groups, not state actors, are behind a wave of cyberattacks](https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks)
-10. [For First Time Since 1940s, Steelworks in Ukrainian City Go Cold](https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html)
+1. [Syria’s Rich Diversity: A Source of Strength or Strife?](https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html)
+2. [On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government](https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html)
+3. [Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+4. [Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights](https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html)
+5. [Kenya declares itself free of Ebola after 42 days with no new cases](https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss)
+6. [UK renews calls for release of Jimmy Lai following reports of hospitalisation](https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss)
+7. [Serbia's student movement finally agrees choice for PM two months after ousting Vučić](https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss)
+8. [No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss)
+9. [Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran](https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)
+10. [The Japanese Women on a Patriotic Mission to Have More Babies](https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html)
 <!-- daily-check end -->
