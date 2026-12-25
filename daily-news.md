@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月24日 10:36:41
+更新时间：2026年12月25日 04:32:53
 
-1. [How Trump Found a U.N. Partner for His Deportation Campaign](https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html)
-2. [The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer](https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html)
-3. [The Chilean Mining Town Swallowed Up by Its Own Success](https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html)
-4. [Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'](https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban)
-5. [Legislation aimed at curbing chip sales to adversaries draws concerns](https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns)
-6. [Russia Attacks Ukraine Ahead of Christmas Truce](https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html)
-7. [Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
-8. [U.S. and China agree to extend their trade truce for 6 months](https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)
-9. [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
-10. [Peru landslide death toll jumps as rescue efforts continue](https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss)
+1. [Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
+2. [Christmas Eve storms bring flight chaos and flood warnings to US](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss)
+3. [As Bangladesh's ousted leader says she'll return any minute, people fear violence](https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss)
+4. [How Trump Found a U.N. Partner for His Deportation Campaign](https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html)
+5. [In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding](https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html)
+6. [Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel](https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel)
+7. ['We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
+8. [Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss)
+9. [Demand for cash jumps in Canada after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)
+10. [Christmas Truce in Ukraine Mostly Holds, So Far](https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html)
 <!-- daily-check end -->
