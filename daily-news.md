@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2026年12月31日 09:33:24
+更新时间：2026年12月31日 11:34:59
 
-1. [Dozens feared dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
-2. [Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)
-3. [Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage](https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss)
-4. [Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
-5. [New year ceasefire between Russia and Ukraine appears to be holding](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
-6. [Former Liberia vice-president ordered back to prison over drug charges](https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss)
+1. [Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
+2. [At least 28 dead and dozens missing after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
+3. [Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes](https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html)
+4. [India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir](https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir)
+5. [Tour bus crashes in Turkey, killing 23 and injuring 25](https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss)
+6. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html)
 7. [Al Jazeera cameraman killed in drone strike on hotel in Sudan](https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss)
-8. [Woolworths says cyber-attack cost the Australian supermarket giant $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
-9. [A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks](https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html)
-10. [After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles](https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html)
+8. [UK woman trafficked to Epstein ranch, New Mexico investigation alleges](https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss)
+9. [The Year When Ukraine Went Back on the Offensive](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)
+10. [Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
 <!-- daily-check end -->
