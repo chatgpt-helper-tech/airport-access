@@ -1,16 +1,16 @@
 # 最新国外新闻速览
 
 <!-- daily-check start -->
-更新时间：2027年1月1日 09:39:09
+更新时间：2027年1月2日 01:35:59
 
-1. [Author discusses what's next for Taiwan](https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan)
-2. [Taiwan pushes back against Trump's comments](https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments)
-3. [Analyst discusses the way forward on Iran](https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran)
-4. [Trump's Iran plans](https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans)
-5. [More than 30 dead and dozens missing in Kashmir avalanche that buried village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)
-6. [Trump says US working to get stranded Americans out of Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
-7. ['Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes](https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss)
-8. [What to Know About the UK’s New Smoking Ban, And Who It Affects](https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html)
-9. [The year ahead: What the world can expect in 2027](https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027)
-10. [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
+1. [The U.S. and Israel have launched new strikes against Iran](https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
+2. [Burnham urged alternative to Iran strikes in Trump call, No 10 says](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
+3. [Israeli Strikes Kill 18 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)
+4. [Avalanches kill dozens in the Indian Himalayas](https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas)
+5. [As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace](https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html)
+6. [For decades, this sculptor has carved the faces of famous Georgians in huge boulders](https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders)
+7. [Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
+8. [Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada](https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html)
+9. [Truck explosion in New York City injures eight people](https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss)
+10. [Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)
 <!-- daily-check end -->
